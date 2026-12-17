@@ -1,0 +1,8 @@
+main_method,installment_band,orders,order_share_pct,avg_paid_brl
+credit_card,1 (full payment),23674,24.2,100.81
+credit_card,2-3,22344,22.8,135.26
+boleto,n/a,19479,19.9,144.65
+credit_card,4-6,15922,16.3,182.12
+credit_card,7+,11951,12.2,334.79
+voucher,n/a,3028,3.1,114.93
+debit_card,n/a,1512,1.5,140.29
